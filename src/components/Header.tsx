@@ -57,12 +57,6 @@ export default function Header() {
                 {item.name}
               </Link>
             ))}
-            <Link
-              href="/contact"
-              className="bg-primary text-primary-foreground px-5 py-2.5 rounded-full text-sm font-medium hover:opacity-90 transition-opacity"
-            >
-              Start a project
-            </Link>
           </nav>
 
           {/* Mobile Menu Button */}
@@ -95,13 +89,6 @@ export default function Header() {
                   {item.name}
                 </Link>
               ))}
-              <Link
-                href="/contact"
-                onClick={() => setIsOpen(false)}
-                className="mt-4 bg-primary text-primary-foreground px-8 py-3 rounded-full text-lg font-medium"
-              >
-                Start a project
-              </Link>
             </nav>
           </motion.div>
         )}
